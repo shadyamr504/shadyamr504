@@ -5,8 +5,6 @@
 <h1 align="center">Hi 👋, I'm Shady Amr</h1>
 <h3 align="center">Backend .NET Developer | Competitive Programmer</h3>
 
-- 🔭 Featured project: **[MoviesApi](https://github.com/shadyamr504/MoviesApi)**, a RESTful API built with ASP.NET Core, EF Core and SQL Server
-- 🤖 Also built **[TagIt Bot](https://github.com/shadyamr504/TagIt-Bot)**, a Telegram bot that organizes links with custom tags
 - 🏆 Solved **1500+** problems on Codeforces, LeetCode and other sites, and coached **ECPC** finalist teams
 - 👥 Former Head of **[ICPC Modern Academy Community](https://github.com/ModernAcademyICPC)**
 - 💬 Ask me about **C#, ASP.NET Core, EF Core**
